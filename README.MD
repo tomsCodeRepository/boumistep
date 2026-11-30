@@ -177,4 +177,12 @@ Les valeurs sensibles doivent être placées dans :
 ## Licence
 
 Projet publié à titre de démonstration.
-Tous droits réservés.
+
+Le code source est distribué sous licence MIT.
+
+Cette application est fournie à des fins d'illustration technique et ne constitue pas un produit finalisé.
+
+
+
+
+
