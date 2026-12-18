@@ -25,23 +25,23 @@ console.log("menuPush.js");
 //                       });
 
 
-            $('#showLeftPush').on('click', function () {
-            /* Open the sidenav */
-                function openNav() {
-                    console.log("open");
-                document.getElementById("mySidenav").style.width = "100%";
-            }
-            openNav();
-              });
-    
-    
-              $('#closebtn').on('click', function () {
-                /* Close/hide the sidenav */
-                function closeNav() {
-                document.getElementById("mySidenav").style.width = "0";
-              }
-            closeNav();
-                          });
+// Ouverture du menu mobile
+$(document).on('click', '#showLeftPush', function () {
+    const sideNav = document.getElementById('mySidenav');
+
+    if (sideNav) {
+        sideNav.style.width = '100%';
+    }
+});
+
+// Fermeture du menu mobile
+$(document).on('click', '#closebtn', function () {
+    const sideNav = document.getElementById('mySidenav');
+
+    if (sideNav) {
+        sideNav.style.width = '0';
+    }
+});
 
 
 

@@ -14,7 +14,7 @@ import './styles/app.scss';
 import 'animate.css';
 
 // start the Stimulus application
-// import './bootstrap';
+ import './bootstrap';
 //import bootstrap from "bootstrap/dist/js/bootstrap.bundle"
 //require('bootstrap');
 
