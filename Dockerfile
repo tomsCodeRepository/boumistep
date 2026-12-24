@@ -2,7 +2,7 @@
 # 1. IMAGE PHP / APACHE
 # ==========================================
 
-FROM php:8.2-apache AS base
+FROM php:8.4-apache AS base
 
 RUN apt-get update && apt-get install -y \
     git \
